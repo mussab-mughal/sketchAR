@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog1.jpg"
+  },
+  {
+    "id": 2,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog2.jpg"
+  },
+{
+    "id": 3,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog3.jpg"
+  },
+  {
+    "id": 4,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog4.jpg"
+  },
+{
+    "id": 5,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog5.jpg"
+  },
+  {
+    "id": 6,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog6.jpg"
+  },
+{
+    "id": 7,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog7.jpg"
+  },
+  {
+    "id": 8,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog8.jpg"
+  },
+{
+    "id": 9,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog9.jpg"
+  },
+  {
+    "id": 10,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog10.jpg"
+  },
+{
+    "id": 11,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog11.jpg"
+  },
+  {
+    "id": 12,
+    "mainCategory": "animals",
+    "subCategoryId": "dogs",
+    "isFavorite": false,
+    "imageUrl": "animals/dogs/dog.jpg"
+  },
+  {
+    "id": 13,
+    "mainCategory": "animals",
+    "subCategoryId": "cats",
+    "isFavorite": false,
+    "imageUrl": "animals/cats/cat1.jpg"
+  }
+]
